@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Image Generator</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="title">
+          <figure><i class="fa-solid fa-wand-magic-sparkles"></i></figure>
+          <h1>AI Image Generator</h1>
+        </div>
+        <div class="theme-toggle">
+          <i class="fa-solid fa-sun"></i>
+          <i class="fa-solid fa-moon"></i>
+        </div>
+      </header>
+
+      <form>
+        <div class="prompt-container">
+          <textarea
+            type="text"
+            class="prompt-input"
+            placeholder="Enter your prompt..."
+            
+          ></textarea>
+         
+        </div>
+        <div class="divider"></div>
+
+        <div class="settings">
+          <div class="setting-group">
+            <span class="setting-label">MODEL</span>
+            <span class="setting-value">FLUX.1-dev</span>
+          </div>
+          <div class="setting-group">
+            <span class="setting-label">IMAGES</span>
+            <span class="setting-value">4 Images</span>
+          </div>
+          <div class="setting-group">
+            <span class="setting-label">SIZE</span>
+            <span class="setting-value">Square (1:1)</span>
+          </div>
+        </div>
+
+        <button class="generate-btn">Generate</button>
+      </form>
+
+      <div class="image-grid">
+        <div class="image-placeholder">Generated image will appear here</div>
+        <div class="image-placeholder">Generated image will appear here</div>
+        <div class="image-placeholder">Generated image will appear here</div>
+        <div class="image-placeholder">Generated image will appear here</div>
+      </div>
+    </div>
+  </body>
+</html>
